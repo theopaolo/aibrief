@@ -1,0 +1,33 @@
+{
+  "fonts": {
+    "families": [],
+    "files": {
+      "woff": [],
+      "woff2": []
+    }
+  },
+  "colors": {
+    "primary": {},
+    "secondary": {},
+    "neutral": {},
+    "accent": {},
+    "semantic": {
+      "success": {},
+      "warning": {},
+      "error": {},
+      "info": {}
+    },
+    "usage": {}
+  },
+  "typeScale": {
+    "base": "",
+    "scale": {},
+    "headings": {},
+    "body": {},
+    "small": {}
+  },
+  "spacing": {
+    "base": "",
+    "scale": {}
+  }
+}
